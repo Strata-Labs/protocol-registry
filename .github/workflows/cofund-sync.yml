@@ -1,0 +1,46 @@
+name: cofund-sync
+# Sends main's dist/registry.json to Cofund, which reads statuses (watch,
+# frozen) only from its own copy. On a push to main that changes it, and after
+# every incidents run: that workflow commits freezes with the workflow token,
+# whose pushes start no push-triggered runs.
+on:
+  push:
+    branches: [main]
+    paths: [dist/registry.json]
+  workflow_run:
+    workflows: [incidents]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cofund-sync
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check dist matches the protocols
+        run: |
+          npm run validate
+          git diff --exit-code -- dist
+      - name: Send to Cofund
+        env:
+          URL: ${{ secrets.COFUND_REGISTRY_SYNC_URL }}
+          SECRET: ${{ secrets.COFUND_REGISTRY_SYNC_SECRET }}
+        run: |
+          curl --fail-with-body --silent --show-error --max-time 60 \
+            -X POST "$URL" \
+            -H "Authorization: Bearer $SECRET" \
+            -H "Content-Type: application/json" \
+            --data-binary @dist/registry.json
