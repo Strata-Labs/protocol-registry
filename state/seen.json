@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-01T20:22:17.755Z",
+ "lastRun": "2026-12-02T02:29:57.644Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -525,6 +525,7 @@
   "llama:6884:1788134400:Aquifer",
   "llama:6908:1772409600:FOOM Cash",
   "llama:693:1644278400:Superfluid",
+  "llama:6945:1796083200:Unlock Protocol",
   "llama:6964:1768867200:Makina",
   "llama:696:1647302400:Agave",
   "llama:6970:1689811200:Utopia",
@@ -536,6 +537,7 @@
   "llama:7125:1767744000:Polycule",
   "llama:7173:1669075200:AUR Protocol",
   "llama:7205:1787961600:Permapod",
+  "llama:7205:1795996800:Permapod",
   "llama:7289:1794614400:Hyprearn Perps",
   "llama:728:1720137600:DefiPlaza",
   "llama:731:1697673600:Synthetify",
@@ -567,6 +569,7 @@
   "llama:807:1652400000:Blizz Finance",
   "llama:809:1627430400:PolyYeld Finance",
   "llama:8141:1794268800:Arcus Perps",
+  "llama:8273:1795737600:DiversiFi",
   "llama:830:1648339200:Revest Finance",
   "llama:8396:1794355200:Rujira AMM Strategies",
   "llama:8575:1794528000:Pennysia",
@@ -1380,6 +1383,7 @@
   "llama:none:1795737600:Atoshi Bridge",
   "llama:none:1795910400:EYEONTHESKY (EOS)",
   "llama:none:1795910400:POTS Money",
+  "llama:none:1796083200:Electrum-LTC",
   "llama:parent#allbridge:1787097600:Allbridge",
   "rekt:https://www.rekt.news/Social-Recovery-Wallets-are-Broken-by-Design",
   "rekt:https://www.rekt.news/defi-ux-problem",
