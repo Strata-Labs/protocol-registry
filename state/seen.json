@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-03T02:30:14.509Z",
+ "lastRun": "2026-12-03T04:23:54.007Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -432,6 +432,7 @@
   "llama:5411:1788048000:Weft V2",
   "llama:5428:1748217600:Dexodus Finance",
   "llama:542:1536883200:NewDex",
+  "llama:5461:1796169600:ApeChain Bridge",
   "llama:546:1674259200:Omm",
   "llama:547:1667433600:pNetwork",
   "llama:5486:1771632000:IoTeX",
@@ -1371,6 +1372,7 @@
   "llama:none:1794268800:Curve Finance (CowSwapBurner)",
   "llama:none:1794700800:Chain Games",
   "llama:none:1794700800:Luxor Commander",
+  "llama:none:1794787200:Lighter user Key Compromise",
   "llama:none:1794787200:Optimizely (OPTIMJACK)",
   "llama:none:1794873600:B18 TimeBank",
   "llama:none:1794960000:Gonka AI",
