@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-04T05:17:16.237Z",
+ "lastRun": "2026-12-04T21:14:19.919Z",
  "seen": [
   "llama:1016:1781395200:Aztec Connect",
   "llama:1028:1651622400:MM Finance Cronos",
@@ -177,6 +177,7 @@
   "llama:2352:1790208000:Bitget",
   "llama:2356:1685404800:El Dorado Exchange",
   "llama:2357:1673395200:Roe Finance",
+  "llama:235:1796342400:PEAKDEFI",
   "llama:2369:1737590400:Phemex",
   "llama:2382:1678147200:Tender Finance",
   "llama:2385:1692316800:Exactly",
@@ -265,6 +266,7 @@
   "llama:319:1656028800:Convex Finance",
   "llama:3210:1688947200:Arcadia V1",
   "llama:3231:1624579200:xWin Finance",
+  "llama:3257:1796169600:ICPSwap",
   "llama:3279:1690156800:Palmswap",
   "llama:3293:1780099200:Gravity Bridge",
   "llama:329:1793491200:Sovryn Dex",
@@ -494,6 +496,7 @@
   "llama:622:1733011200:Clipper",
   "llama:6230:1756080000:Panoptic V1.1",
   "llama:6262:1748390400:Cork V1",
+  "llama:6271:1796256000:Hydration Lending",
   "llama:6288:1768608000:Meteora DAMM V2",
   "llama:6295:1781827200:Namada Shielded Pools",
   "llama:6298:1758931200:Hyperdrive HL Lending",
